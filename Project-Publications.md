@@ -8,7 +8,7 @@
 
 1. R. D. Falgout, M. Lecouvez, and C. S. Woodward, [A Parallel-in-Time Algorithm for Variable Step Multistep Methods](papers/2017_BDF_Paper_v1.pdf), SIAM J. Sci. Comput, (submitted), (2017). LLNL-JRNL-739759
 
-1. H. De Sterck, R. D. Falgout, A. J. M Howse, S. P. MacLachlan, and J. B. Schroder, [Parallel-in-Time Multigrid with Adaptive Spatial Coarsening for the Linear Advection and Inviscid Burgers Equations](mgrit_adaptive_coarsening_article.pdf), SIAM J. Sci. Comput, (submitted), (2017).  [Supplementary Materials.](mgrit_adaptive_coarsening_supplement.pdf) LLNL-JRNL-737050.
+1. H. De Sterck, R. D. Falgout, A. J. M Howse, S. P. MacLachlan, and J. B. Schroder, [Parallel-in-Time Multigrid with Adaptive Spatial Coarsening for the Linear Advection and Inviscid Burgers Equations](papers/mgrit_adaptive_coarsening_article.pdf), SIAM J. Sci. Comput, (submitted), (2017).  [Supplementary Materials.](papers/mgrit_adaptive_coarsening_supplement.pdf) LLNL-JRNL-737050.
 
 1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations, Numer. Linear Algebra Appl., (accepted), (2017). LLNL-JRNL-731168.
 
