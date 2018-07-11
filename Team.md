@@ -1,26 +1,15 @@
-Current contributors to the XBraid project include
+Current contributors to the XBraid project include:
 
-1. Rob Falgout, Lawrence Livermore National Laboratory
-
-1. Jacob Schroder, University of New Mexico
-
-1. Stephanie Friedhoff, University of Wuppertal
-
-1. Stefanie Guenther, University of Kaiserslautern
-
-1. Scott Maclachlan, Memorial University
-
-1. Hans De Sterck, Monash University
-
-1. Alex Howse, Red Deer College
-
-1. Benjamin O'Neill, University of Colorado
-
-1. Tzanio Kolev, Lawrence Livermore National Laboratory
-
-1. Veselin Dobrev, Lawrence Livermore National Laboratory 
+|  |  |  |
+|:--:|:--:|:--:|
+|[[img/falgout.png]]                    | [[img/schroder.jpg]]              | [[img/friedhoff.png]]            |
+| Rob Falgout, LLNL                     | Jacob Schroder, U. New Mexico     | Stephanie Friedhoff, U. Wuppertal|
+|[[img/guenther.png]]                   | [[img/maclachlan.png]]            | [[img/desterck.jpeg]]            |
+| Stefanie Guenther, U. Kaiserslautern  | Scott Maclachlan, Memorial U.     | Hans De Sterck, Monash University|
+|[[img/howse.jpg]]                      | [[img/oneill.png]]                | [[img/kolev.png]]                |
+| Alex Howse, Red Deer College          | Ben O'Neill, U. Colorado          | Tzanio Kolev, LLNL               |
+|[[img/dobrev.jpg]]                     |                                   |                                  |
+| Veselin Dobrev, LLNL                  |                                   |                                  |
 
 
-
-
-(Please Jacob or Rob if you should be on the above list!)
+_(Please Jacob or Rob if you should be on the above list!)_
