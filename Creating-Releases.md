@@ -20,7 +20,7 @@ This approach is based loosely on Semantic Versioning, but ultimately the decisi
  
 1. Update CHANGELOG to reflect important changes reflected in the commit history
 
-1. Make sure that the regression tests pass cleanly (see Testing).
+1. Make sure that the regression tests pass cleanly (see [Testing](https://github.com/XBraid/xbraid/wiki/Regression-Tests)).
  
 1. Review documentation, especially 
 braid/docs/user_manual.pdf
