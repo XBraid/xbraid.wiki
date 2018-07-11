@@ -36,17 +36,3 @@ git push origin --tags
     * Add this string "See CHANGELOG for details of new features."
 
 1. Double check the links for the manuals and tar-balls 
-
-
-### Finding Release Information
-
-Each release version of XBraid has version information in the file braid/VERSION, such as
-
-    XBraid Version: 
-    1.1 beta
- 
-    XBraid Git Hash: 
-    976f1e289387b502c44e2dcbc653b5ad5fe96e31
- 
-    Date: 
-    2015.03.22 at 20.31
