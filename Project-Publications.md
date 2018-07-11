@@ -1,5 +1,5 @@
-**<a href="#Tutorials">GoTo Tutorials</a>**  
-**<a href="#TechnicalReports">GoTo Technical Reports</a>**
+**<a href="#Tutorials">Go To Tutorials</a>**  
+**<a href="#TechnicalReports">Go To Technical Reports</a>**
 
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
