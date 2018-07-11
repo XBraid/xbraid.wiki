@@ -1,10 +1,10 @@
 ## PEER-REVIEWED PUBLICATIONS
 
-1. S. Gunther, N. R. Gauger, and J. B. Schroder, A Non-Intrusive Parallel-in-Time Approach for Simultaneous Optimization with Unsteady PDEs, Optimization Methods and Software, (submitted), (2018).  LLNL-JRNL-744565.
+1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Approach for Simultaneous Optimization with Unsteady PDEs](https://arxiv.org/abs/1801.06356), Optimization Methods and Software, (submitted), (2018).  LLNL-JRNL-744565.
 
-1. J. B. Schroder, Parallelizing Over Artificial Neural Network Training Runs with Multigrid, arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
+1. J. B. Schroder, [Parallelizing Over Artificial Neural Network Training Runs with Multigrid](https://arxiv.org/abs/1708.02276), arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
 
-1. J. B. Schroder, M. Lecouvez, R. D. Falgout, C. S. Woodward, P. Top, Parallel-in-Time Solution of Power Systems with Scheduled Events, 2018 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2018). LLNL-CONF-740658.
+1. J. B. Schroder, M. Lecouvez, R. D. Falgout, C. S. Woodward, P. Top, [Parallel-in-Time Solution of Power Systems with Scheduled Events](papers/2017_PES_Paper_v1.pdf), 2018 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2018). LLNL-CONF-740658.
 
 1. R. D. Falgout, M. Lecouvez, and C. S. Woodward, A Parallel-in-Time Algorithm for Variable Step Multistep Methods, SIAM J. Sci. Comput, (submitted), (2017). LLNL-JRNL-739759
 
