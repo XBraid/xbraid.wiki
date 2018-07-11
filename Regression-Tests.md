@@ -6,32 +6,44 @@ Source code pushed to the master branch is expected to run cleanly through the r
 
 For full instructions on regression testing, see braid/test/README.md
  
-1. Essentially, you can run individual tests like
+Essentially, you can run individual tests like
 
-   cd braid/test/  
-   ./diffusion2d.sh  
+     cd braid/test/  
+     ./diffusion2d.sh  
 
 which will compile the code, run a battery of tests and report any fails in a new directory
 
-   ./diffusion2d.dir
+     ./diffusion2d.dir
 
 where the following command should return all zero sized files
 
-   ll diffusion2D.dir/*err*
+     ll diffusion2D.dir/*err*
 
-The expected output for a test is in 
-   diffusion2D.saved.0
+### Individual Tests
+
+Inside of the diffusion2D.dir directory, the expected output for a test is in 
+
+     diffusion2D.saved.0
+
 while the actual output is in 
-   std.out.0
+
+     std.out.0
+
 and the diff, i.e., error is in 
-   std.err.0
+
+     std.err.0
 
 The raw output for a test is in 
-   unfiltered.std.out.0
+
+     unfiltered.std.out.0
+
+### Full Regression Tests
 
 To run the full regression tests, do 
-   cd braid/test
-   ./test.sh machine_tux.sh
-and examine machine_tux.err and machine_tux.dir.  But keep in mind that 
-some of these have stored output to match Jacob's tux box. 
+
+     cd braid/test
+     ./test.sh machine_mac.sh
+
+and examine `machine_mac.err` and `machine_mac.dir`.  But keep in mind that 
+some of these have stored output to match Jacob's MacBook. 
  
