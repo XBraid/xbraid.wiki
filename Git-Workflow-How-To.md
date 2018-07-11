@@ -72,4 +72,4 @@ Other useful ways to visualize branch history, commit diffs, ...
 
 ### Writing Effective Git Commit Logs
 
-When entering commit log information, type in a short descriptive title line following by a blank line then any additional information that may be useful. Git will use the title line in commands like git log --graph --oneline above. More discussion on how to write an effective git log message can be found [here](http://chris.beams.io/posts/git-commit/).
+When entering commit log information, type in a short descriptive title line following by a blank line then any additional information that may be useful. Git will use the title line in commands like `git log --graph --oneline` above. More discussion on how to write an effective git log message can be found [here](http://chris.beams.io/posts/git-commit/).
