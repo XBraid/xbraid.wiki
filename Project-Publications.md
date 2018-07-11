@@ -24,11 +24,11 @@
 
 1. V. Dobrev, Tz. Kolev, N. A. Petersson, and J. B. Schroder, [Two-level convergence theory for Multigrid Reduction in Time (MGRIT)](papers/mgrit-theory-2016-v2.pdf),  SIAM J. Sci. Comput., 39 (2017), pp. 501-527.  LLNL-JRNL-692418.
 
-1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder and S. Vandewalle, Multigrid Methods with Space-Time Concurrency, Computing and Visualization in Science, Springer, (2017). LLNL-JRNL-678572.
+1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](papers/pit-mg-space-time-2015-v2.pdf), Computing and Visualization in Science, Springer, (2017). LLNL-JRNL-678572.
 
-1. R. D. Falgout, S. Friedhoff, Tz. V. Kolev, S. P. MacLachlan, and J. B. Schroder, Parallel Time Integration with Multigrid, SIAM J. Sci. Comput., 36 (2014), pp.C635-C661. LLNL-JRNL-645325.
+1. R. D. Falgout, S. Friedhoff, Tz. V. Kolev, S. P. MacLachlan, and J. B. Schroder, [Parallel Time Integration with Multigrid](papers/mgritPaper-2013-3.pdf), SIAM J. Sci. Comput., 36 (2014), pp.C635-C661. LLNL-JRNL-645325.
 
-1. S. Friedhoff, R. Falgout, T. Kolev, S. MacLachlan, and J. Schroder, A Multigrid-in-Time Algorithm for Solving Evolution Equations in Parallel, Student paper winner, Sixteenth Copper Mountain Conference on Multigrid Methods, Copper Mountain, Colorado. March, 2013. LLNL-CONF-606952.
+1. S. Friedhoff, R. Falgout, T. Kolev, S. MacLachlan, and J. Schroder, [A Multigrid-in-Time Algorithm for Solving Evolution Equations in Parallel](papers/copperStudentPaper_2013.pdf), Student paper winner, Sixteenth Copper Mountain Conference on Multigrid Methods, Copper Mountain, Colorado. March, 2013. LLNL-CONF-606952.
 
 
 ## TECHNICAL REPORTS
