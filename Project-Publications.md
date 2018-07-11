@@ -18,12 +18,11 @@
 
 1. H. Gahvari, V. A. Dobrev, R. D. Falgout, Tz. V. Kolev, J. B. Schroder, M. Schulz and U. M. Yang, [A Performance Model for Allocating the Parallelism in a Multigrid-in-Time Solver](papers/BraidSC16.pdf), The 7th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS16), Supercomputing 16.  LLNL-CONF-701995.
 
-1. M. Lecouvez, R. D. Falgout, C. S. Woodward, and P. Top, A parallel multigrid reduction in time method for power systems, in Power and Energy Society General Meeting (PESGM), 2016, IEEE, 2016,
-pp. 1–5. LNL-CONF-679148
+1. M. Lecouvez, R. D. Falgout, C. S. Woodward, and P. Top, [A parallel multigrid reduction in time method for power systems](papers/PES_Braid_2016.pdf), in Power and Energy Society General Meeting (PESGM), 2016, IEEE, 2016, pp. 1–5. LNL-CONF-679148
 
-1. R. D. Falgout, T. A. Manteuffel, B. O’Neill, and J. B. Schroder, Multigrid reduction in time for nonlinear parabolic problems: A Case Study,  SIAM J. Sci. Comput., 39 (2017), pp 298-322. LLNL-JRNL-692258.
+1. R. D. Falgout, T. A. Manteuffel, B. O’Neill, and J. B. Schroder, [Multigrid reduction in time for nonlinear parabolic problems: A Case Study](papers/mgrit_nonlinear_2016_v2.pdf),  SIAM J. Sci. Comput., 39 (2017), pp 298-322. LLNL-JRNL-692258.
 
-1. V. Dobrev, Tz. Kolev, N. A. Petersson, and J. B. Schroder, Two-level convergence theory for Multigrid Reduction in Time (MGRIT),  SIAM J. Sci. Comput., 39 (2017), pp. 501-527.  LLNL-JRNL-692418.
+1. V. Dobrev, Tz. Kolev, N. A. Petersson, and J. B. Schroder, [Two-level convergence theory for Multigrid Reduction in Time (MGRIT)](papers/mgrit-theory-2016-v2.pdf),  SIAM J. Sci. Comput., 39 (2017), pp. 501-527.  LLNL-JRNL-692418.
 
 1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder and S. Vandewalle, Multigrid Methods with Space-Time Concurrency, Computing and Visualization in Science, Springer, (2017). LLNL-JRNL-678572.
 
