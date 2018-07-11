@@ -12,4 +12,4 @@ Current contributors to the XBraid project include:
 | Veselin Dobrev, LLNL                  |                                   |                                  |
 
 
-_(Please Jacob or Rob if you should be on the above list!)_
+_(Please email Jacob or Rob if you should be on the above list!)_
