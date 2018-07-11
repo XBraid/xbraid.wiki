@@ -1,8 +1,10 @@
-Some of this document is motivated by the [GitFlow model](http://nvie.com/posts/a-successful-git-branching-model/)
-
-### Adding Non-trivial Features
+_Some of this document is motivated by the [GitFlow model](http://nvie.com/posts/a-successful-git-branching-model/)_
+``
+## Adding Non-trivial Features
 
 Non-trivial features will be developed on a separate branch with a name of the form *-dev. Once the feature is finished, tested, and approved, it will be merged back into the master branch and the development branch will be deleted. Here is an example workflow for feature "foo":
+
+### Create New Development Branch 
 
 Clone braid into directory braid-foo-dev and change to that directory.
 
@@ -19,7 +21,7 @@ sure that push/pull track the remote branch (the -u option).
 
     git push -u origin foo-dev
 
-### Develop code.
+### Then Develop code
 
     git status       # See the status of code changes in the branch
     git add <files>  # Stage files to be commited to the branch
@@ -30,14 +32,18 @@ sure that push/pull track the remote branch (the -u option).
     git pull         # Pull co-developer changes from remote branch
     ...
 
-Test the code. It may be useful to merge the master branch into the feature branch at this point, especially if lots of changes were also made on master. Use the --no-ff option any time a merge of two different branches is done, because it produces better branching visualization and history.
+### Then Test the code 
+
+It may be useful to merge the master branch into the feature branch at this point, especially if lots of changes were also made on master. Use the --no-ff option any time a merge of two different branches is done, because it produces better branching visualization and history.
 
     git checkout master       # Change to the master branch
     git pull                  # Pull in any new changes made to the master branch
     git checkout foo-dev      # Change back to the foo-dev branch
     git merge --no-ff master  # Merge master into the foo-dev branch
 
-Create a pull request to finalize changes before merging into the master branch. This is done inside Stash.
+### Then Create Pull Request
+
+Create a pull request to finalize changes before merging into the master branch. 
 
 Merge the feature into the master branch.
 
@@ -50,7 +56,7 @@ Delete the feature branch both locally and remotely.
     git branch -d foo-dev
     git push origin --delete foo-dev
 
-### Useful Git Commands and Information
+## Useful Git Commands and Information
 
 See a list of local and remote branches and which is the current branch.
 
