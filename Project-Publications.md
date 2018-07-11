@@ -10,13 +10,13 @@
 
 1. H. De Sterck, R. D. Falgout, A. J. M Howse, S. P. MacLachlan, and J. B. Schroder, [Parallel-in-Time Multigrid with Adaptive Spatial Coarsening for the Linear Advection and Inviscid Burgers Equations](papers/mgrit_adaptive_coarsening_article.pdf), SIAM J. Sci. Comput, (submitted), (2017).  [Supplementary Materials.](papers/mgrit_adaptive_coarsening_supplement.pdf) LLNL-JRNL-737050.
 
-1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations, Numer. Linear Algebra Appl., (accepted), (2017). LLNL-JRNL-731168.
+1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, [Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations](papers/2017-mgrit-elasticity-v1.pdf), Numer. Linear Algebra Appl., (accepted), (2017). LLNL-JRNL-731168.
 
-1. S. Gunther, N. R. Gauger, and J. B. Schroder, A Non-Intrusive Parallel-in-Time Adjoint Solver with the XBraid Library, Computing and Visualization in Science, Springer, (accepted), (2017). LLNL-JRNL-730159.
+1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Adjoint Solver with the XBraid Library](https://arxiv.org/abs/1705.00663), Computing and Visualization in Science, Springer, (2018). LLNL-JRNL-730159.
 
-1. A. J. M. Howse (in collaboration with H. De Sterck, R. D. Falgout, S. P. Machlachlan, and J. B. Schroder), Multigrid Reduction in Time with Adaptive Spatial Coarsening for the Linear Advection Equation, Student Paper Winner, 18th Copper Mountain Conference on Multigrid Methods, Copper Mountain, Colorado.  March, 2017.  LLNL-PROC-716758 
+1. A. J. M. Howse (in collaboration with H. De Sterck, R. D. Falgout, S. P. Machlachlan, and J. B. Schroder), [Multigrid Reduction in Time with Adaptive Spatial Coarsening for the Linear Advection Equation](papers/adaptive_coarsening_advection_2017.pdf), Student Paper Winner, 18th Copper Mountain Conference on Multigrid Methods, Copper Mountain, Colorado.  March, 2017.  LLNL-PROC-716758 
 
-1. H. Gahvari, V. A. Dobrev, R. D. Falgout, Tz. V. Kolev, J. B. Schroder, M. Schulz and U. M. Yang, A Performance Model for Allocating the Parallelism in a Multigrid-in-Time Solver, The 7th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS16), Supercomputing 16.  LLNL-CONF-701995.
+1. H. Gahvari, V. A. Dobrev, R. D. Falgout, Tz. V. Kolev, J. B. Schroder, M. Schulz and U. M. Yang, [A Performance Model for Allocating the Parallelism in a Multigrid-in-Time Solver](papers/BraidSC16.pdf), The 7th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS16), Supercomputing 16.  LLNL-CONF-701995.
 
 1. M. Lecouvez, R. D. Falgout, C. S. Woodward, and P. Top, A parallel multigrid reduction in time method for power systems, in Power and Energy Society General Meeting (PESGM), 2016, IEEE, 2016,
 pp. 1–5. LNL-CONF-679148
