@@ -4,10 +4,10 @@ Some of this document is motivated by the [GitFlow model](http://nvie.com/posts/
 
 Non-trivial features will be developed on a separate branch with a name of the form *-dev. Once the feature is finished, tested, and approved, it will be merged back into the master branch and the development branch will be deleted. Here is an example workflow for feature "foo":
 
-Clone hypre into directory hypre-foo-dev and change to that directory.
+Clone braid into directory braid-foo-dev and change to that directory.
 
-    git clone <hypre-repo> hypre-foo-dev
-    cd hypre-foo-dev
+    git clone <braid-repo> braid-foo-dev
+    cd braid-foo-dev
 
 Create new branch foo-dev (if not already present) and change to that branch.
 
