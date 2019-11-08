@@ -20,7 +20,7 @@ This approach is based loosely on Semantic Versioning, but ultimately the decisi
  
 1. Update CHANGELOG to reflect important changes reflected in the commit history
 
-1. Make sure that the regression tests pass cleanly (see Testing).
+1. Make sure that the regression tests pass cleanly (see [Testing](https://github.com/XBraid/xbraid/wiki/Regression-Tests)).
  
 1. Review documentation, especially 
 braid/docs/user_manual.pdf
@@ -36,17 +36,3 @@ git push origin --tags
     * Add this string "See CHANGELOG for details of new features."
 
 1. Double check the links for the manuals and tar-balls 
-
-
-### Finding Release Information
-
-Each release version of XBraid has version information in the file braid/VERSION, such as
-
-    XBraid Version: 
-    1.1 beta
- 
-    XBraid Git Hash: 
-    976f1e289387b502c44e2dcbc653b5ad5fe96e31
- 
-    Date: 
-    2015.03.22 at 20.31

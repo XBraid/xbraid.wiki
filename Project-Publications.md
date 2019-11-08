@@ -1,20 +1,30 @@
-**<a href="#Tutorials">GoTo Tutorials</a>**  
-**<a href="#TechnicalReports">GoTo Technical Reports</a>**
+**<a href="#Tutorials">Go To Tutorials</a>**  
+**<a href="#TechnicalReports">Go To Technical Reports</a>**
 
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
-1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Approach for Simultaneous Optimization with Unsteady PDEs](https://arxiv.org/abs/1801.06356), Optimization Methods and Software, (submitted), (2018).  LLNL-JRNL-744565.
+1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2019).
 
-1. J. B. Schroder, [Parallelizing Over Artificial Neural Network Training Runs with Multigrid](https://arxiv.org/abs/1708.02276), arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
+1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, (submitted), (2019).
+
+1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (submitted), (2019).
+
+1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal Coarse-Grid Operators for Linear Advection](https://arxiv.org/abs/1910.03726), SIAM J. Sci. Comput, (submitted), (2019).  LLNL-JRNL-789101.
+
+1. S. Gunther, L. Ruthotto, J. B. Schroder, E. C. Cyr, and N. R. Gauger, [Layer-Parallel Training of Deep Residual Neural Network](https://arxiv.org/abs/1812.04352), SIAM J. Math Data Science. (accepted), (2019).
+
+1. B. S. Southworth, [Necessary conditions and tight two-level convergence bounds for parareal and multigrid reduction in time](https://arxiv.org/abs/1810.07292), SIAM J. Matrix Anal., pp. 564-608. 40 (2019)..
+
+1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Approach for Simultaneous Optimization with Unsteady PDEs](https://arxiv.org/abs/1801.06356), Optimization Methods and Software, pp.1-16, (2018).  LLNL-JRNL-744565.
 
 1. J. B. Schroder, M. Lecouvez, R. D. Falgout, C. S. Woodward, P. Top, [Parallel-in-Time Solution of Power Systems with Scheduled Events](papers/2017_PES_Paper_v1.pdf), 2018 Power and Energy Society General Meeting (PESGM), IEEE, (2018). LLNL-CONF-740658.
 
-1. R. D. Falgout, M. Lecouvez, and C. S. Woodward, [A Parallel-in-Time Algorithm for Variable Step Multistep Methods](papers/2017_BDF_Paper_v1.pdf), SIAM J. Sci. Comput, (submitted), (2017). LLNL-JRNL-739759
+1. R. D. Falgout, M. Lecouvez, and C. S. Woodward, [A Parallel-in-Time Algorithm for Variable Step Multistep Methods](papers/2017_BDF_Paper_v1.pdf), Journal of Computational Science, 37 (2019), pp. 101-029. LLNL-JRNL-739759
 
-1. H. De Sterck, R. D. Falgout, A. J. M Howse, S. P. MacLachlan, and J. B. Schroder, [Parallel-in-Time Multigrid with Adaptive Spatial Coarsening for the Linear Advection and Inviscid Burgers Equations](papers/mgrit_adaptive_coarsening_article.pdf), SIAM J. Sci. Comput, (submitted), (2017).  [Supplementary Materials.](papers/mgrit_adaptive_coarsening_supplement.pdf) LLNL-JRNL-737050.
+1. H. De Sterck, R. D. Falgout, A. J. M Howse, S. P. MacLachlan, and J. B. Schroder, [Parallel-in-Time Multigrid with Adaptive Spatial Coarsening for the Linear Advection and Inviscid Burgers Equations](papers/mgrit_adaptive_coarsening_article.pdf), SIAM J. Sci. Comput, 41 (2019), pp. A538-A565.  [Supplementary Materials.](papers/mgrit_adaptive_coarsening_supplement.pdf) LLNL-JRNL-737050.
 
-1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, [Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations](papers/2017-mgrit-elasticity-v1.pdf), Numer. Linear Algebra Appl., (accepted), (2017). LLNL-JRNL-731168.
+1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, [Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations](papers/2017-mgrit-elasticity-v1.pdf), Numer. Linear Algebra Appl., pp. 1-18. 25 (2017). LLNL-JRNL-731168.
 
 1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Adjoint Solver with the XBraid Library](https://arxiv.org/abs/1705.00663), Computing and Visualization in Science, Springer, (2018). LLNL-JRNL-730159.
 
@@ -43,6 +53,7 @@
 
 1. R. D. Falgout, A. Katz, Tz. V. Kolev, J. B. Schroder, A. Wissink, U. M. Yang, [Parallel Time Integration with Multigrid Reduction for a Compressible Fluid Dynamics Application](papers/strand2d-pit-2014.pdf), Technical Report, LLNL-JRNL-663416.
 
+1. J. B. Schroder, [Parallelizing Over Artificial Neural Network Training Runs with Multigrid](https://arxiv.org/abs/1708.02276), arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
 
 <a name="Tutorials"></a> 
 #### Tutotrials
