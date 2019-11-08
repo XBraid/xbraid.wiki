@@ -8,7 +8,7 @@
 
 1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, (submitted), (2019).
 
-1. S. Friedhoff, and B. S. Southworth, [On" Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (submitted), (2019).
+1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (submitted), (2019).
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal Coarse-Grid Operators for Linear Advection](https://arxiv.org/abs/1910.03726), SIAM J. Sci. Comput, (submitted), (2019).  LLNL-JRNL-789101.
 
