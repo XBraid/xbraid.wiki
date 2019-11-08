@@ -24,9 +24,9 @@
 
 1. J. B. Schroder, M. Lecouvez, R. D. Falgout, C. S. Woodward, P. Top, [Parallel-in-Time Solution of Power Systems with Scheduled Events](papers/2017_PES_Paper_v1.pdf), 2018 Power and Energy Society General Meeting (PESGM), IEEE, (2018). LLNL-CONF-740658.
 
-1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, [Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations](papers/2017-mgrit-elasticity-v1.pdf), Numer. Linear Algebra Appl., pp. 1-18. 25 (2017). LLNL-JRNL-731168.
-
 1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Adjoint Solver with the XBraid Library](https://arxiv.org/abs/1705.00663), Computing and Visualization in Science, Springer, (2018). LLNL-JRNL-730159.
+
+1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, [Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations](papers/2017-mgrit-elasticity-v1.pdf), Numer. Linear Algebra Appl., pp. 1-18. 25 (2017). LLNL-JRNL-731168.
 
 1. A. J. M. Howse (in collaboration with H. De Sterck, R. D. Falgout, S. P. Machlachlan, and J. B. Schroder), [Multigrid Reduction in Time with Adaptive Spatial Coarsening for the Linear Advection Equation](papers/adaptive_coarsening_advection_2017.pdf), Student Paper Winner, 18th Copper Mountain Conference on Multigrid Methods, Copper Mountain, Colorado.  March, 2017.  LLNL-PROC-716758 
 
