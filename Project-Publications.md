@@ -49,11 +49,11 @@
 #### Technical Reports
 1. J.B Schroder, [On the Use of Artificial Dissipation for Hyperbolic Problems and Multigrid Reduction in Time  (MGRIT)](papers/2018_art_diss_techrep.pdf), 2018, Technical Report, LLNL-TR-750825.
 
+1. J. B. Schroder, [Parallelizing Over Artificial Neural Network Training Runs with Multigrid](https://arxiv.org/abs/1708.02276), arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
+
 1. R.D. Falgout, T.A. Manteuffel, J.B. Schroder, B. Southworth, [Parallel-in-time for moving meshes](papers/MovingMesh_2016.pdf), Technical Report, 2016, LLNL-TR-681918.
 
-1. R. D. Falgout, A. Katz, Tz. V. Kolev, J. B. Schroder, A. Wissink, U. M. Yang, [Parallel Time Integration with Multigrid Reduction for a Compressible Fluid Dynamics Application](papers/strand2d-pit-2014.pdf), Technical Report, LLNL-JRNL-663416.
-
-1. J. B. Schroder, [Parallelizing Over Artificial Neural Network Training Runs with Multigrid](https://arxiv.org/abs/1708.02276), arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
+1. R. D. Falgout, A. Katz, Tz. V. Kolev, J. B. Schroder, A. Wissink, U. M. Yang, [Parallel Time Integration with Multigrid Reduction for a Compressible Fluid Dynamics Application](papers/strand2d-pit-2014.pdf), Technical Report, 2014, LLNL-JRNL-663416.
 
 <a name="Tutorials"></a> 
 #### Tutotrials
