@@ -30,15 +30,15 @@
 
 1. A. J. M. Howse (in collaboration with H. De Sterck, R. D. Falgout, S. P. Machlachlan, and J. B. Schroder), [Multigrid Reduction in Time with Adaptive Spatial Coarsening for the Linear Advection Equation](papers/adaptive_coarsening_advection_2017.pdf), Student Paper Winner, 18th Copper Mountain Conference on Multigrid Methods, Copper Mountain, Colorado.  March, 2017.  LLNL-PROC-716758 
 
-1. H. Gahvari, V. A. Dobrev, R. D. Falgout, Tz. V. Kolev, J. B. Schroder, M. Schulz and U. M. Yang, [A Performance Model for Allocating the Parallelism in a Multigrid-in-Time Solver](papers/BraidSC16.pdf), The 7th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS16), Supercomputing 16.  LLNL-CONF-701995.
-
-1. M. Lecouvez, R. D. Falgout, C. S. Woodward, and P. Top, [A parallel multigrid reduction in time method for power systems](papers/PES_Braid_2016.pdf), in Power and Energy Society General Meeting (PESGM), 2016, IEEE, 2016, pp. 1–5. LNL-CONF-679148
-
 1. R. D. Falgout, T. A. Manteuffel, B. O’Neill, and J. B. Schroder, [Multigrid reduction in time for nonlinear parabolic problems: A Case Study](papers/mgrit_nonlinear_2016_v2.pdf),  SIAM J. Sci. Comput., 39 (2017), pp 298-322. LLNL-JRNL-692258.
 
 1. V. Dobrev, Tz. Kolev, N. A. Petersson, and J. B. Schroder, [Two-level convergence theory for Multigrid Reduction in Time (MGRIT)](papers/mgrit-theory-2016-v2.pdf),  SIAM J. Sci. Comput., 39 (2017), pp. 501-527.  LLNL-JRNL-692418.
 
 1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](papers/pit-mg-space-time-2015-v2.pdf), Computing and Visualization in Science, Springer, (2017). LLNL-JRNL-678572.
+
+1. H. Gahvari, V. A. Dobrev, R. D. Falgout, Tz. V. Kolev, J. B. Schroder, M. Schulz and U. M. Yang, [A Performance Model for Allocating the Parallelism in a Multigrid-in-Time Solver](papers/BraidSC16.pdf), The 7th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS16), Supercomputing 16.  LLNL-CONF-701995.
+
+1. M. Lecouvez, R. D. Falgout, C. S. Woodward, and P. Top, [A parallel multigrid reduction in time method for power systems](papers/PES_Braid_2016.pdf), in Power and Energy Society General Meeting (PESGM), 2016, IEEE, 2016, pp. 1–5. LNL-CONF-679148
 
 1. R. D. Falgout, S. Friedhoff, Tz. V. Kolev, S. P. MacLachlan, and J. B. Schroder, [Parallel Time Integration with Multigrid](papers/mgritPaper-2013-3.pdf), SIAM J. Sci. Comput., 36 (2014), pp.C635-C661. LLNL-JRNL-645325.
 
