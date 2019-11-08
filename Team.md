@@ -6,7 +6,7 @@ Current contributors to the XBraid project include:
 | Rob Falgout, LLNL                     | Jacob Schroder, U. New Mexico     | Stephanie Friedhoff, U. Wuppertal|
 |[[img/guenther.png]]                   | [[img/maclachlan.png]]            | [[img/desterck.jpeg]]            |
 | Stefanie Guenther, U. Kaiserslautern  | Scott Maclachlan, Memorial U.     | Hans De Sterck, Monash University|
-|[[img/howse.jpg]]                      | [[img/southworth.png]]            | [[img/kolev.png]]                |
+|[[img/howse.jpg]]                      | [[img/southworth.jpg]]            | [[img/kolev.png]]                |
 | Alex Howse, Red Deer College          | Ben Southworth, U. Colorado       | Tzanio Kolev, LLNL               |
 |[[img/dobrev.jpg]]                     |                                   |                                  |
 | Veselin Dobrev, LLNL                  |                                   |                                  |
