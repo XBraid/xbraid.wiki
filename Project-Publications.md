@@ -4,9 +4,13 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer. (submitted), 2019. 
+
+1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://math.unm.edu/~schroder/docs/CyGuSc2019.pdf), Computing and Visualization in Science, Springer, (submitted), (2019). 
+
 1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2019).
 
-1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, (submitted), (2019).
+1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, (accepted), (2019).
 
 1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (submitted), (2019).
 
