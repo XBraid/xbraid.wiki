@@ -6,7 +6,7 @@
 
 1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer, (submitted), 2019. 
 
-1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (submitted), (2019). 
+1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted), (2019). 
 
 1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2019).
 
