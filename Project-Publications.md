@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). Electronic Transactions on Numerical Analysis. (submitted) (2020).  
+
 1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer, (submitted), 2019. 
 
 1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted), (2019). 
@@ -15,6 +17,8 @@
 1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (submitted), (2019).
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal Coarse-Grid Operators for Linear Advection](https://arxiv.org/abs/1910.03726), SIAM J. Sci. Comput, (submitted), (2019).  LLNL-JRNL-789101.
+
+1. J. Christopher, X. Gao, S. Guzik, R. D. Falgout, and J. B. Schroder, Parallel In Time for a Fully Space-Time Adaptive Mesh Refinement Algorithm. AIAA SciTech Forum, pp. 1-10. (Jan, 2020).
 
 1. S. Gunther, L. Ruthotto, J. B. Schroder, E. C. Cyr, and N. R. Gauger, [Layer-Parallel Training of Deep Residual Neural Network](https://arxiv.org/abs/1812.04352), SIAM J. Math Data Science. (accepted), (2019).
 
