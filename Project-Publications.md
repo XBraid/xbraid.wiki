@@ -4,19 +4,19 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
-1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). Electronic Transactions on Numerical Analysis. (submitted) (2020).  
+1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). ETNA. (submitted) (2020).  
 
 1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint, (submitted) (2019).
 
-1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer, (submitted) (2019). 
+1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Comput. Vis. Science, Springer, (submitted) (2019). 
 
 1. M. Bolten, S. Friedhoff, J. Hahne, S. Schöps, [Parallel-in-Time Simulation of an Electrical Machine using MGRIT](https://arxiv.org/abs/1912.03106), Arxiv preprint, (submitted) (2019). 
 
-1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted) (2019). 
+1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Comput. Vis. Science, Springer, (accepted) (2019). 
 
-1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (accepted), (2020).
+1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl., (accepted), (2020).
 
-1. H. De Sterck, S. Friedhoff, A. J. Howse, and S. P. MacLachlan. [Convergence analysis for parallel‐in‐time solution of hyperbolic systems](https://arxiv.org/abs/1903.08928). Numerical Linear Algebra with Applications, e2271, 27 (2020). 
+1. H. De Sterck, S. Friedhoff, A. J. Howse, and S. P. MacLachlan. [Convergence analysis for parallel‐in‐time solution of hyperbolic systems](https://arxiv.org/abs/1903.08928). Numer. Linear Algebra Appl., e2271, 27 (2020). 
 
 1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, pp. A771-A796. 42 (2020).
 
@@ -40,7 +40,7 @@
 
 1. J. B. Schroder, M. Lecouvez, R. D. Falgout, C. S. Woodward, P. Top, [Parallel-in-Time Solution of Power Systems with Scheduled Events](papers/2017_PES_Paper_v1.pdf), 2018 Power and Energy Society General Meeting (PESGM), IEEE, (2018). LLNL-CONF-740658.
 
-1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Adjoint Solver with the XBraid Library](https://arxiv.org/abs/1705.00663), Computing and Visualization in Science, Springer, (2018). LLNL-JRNL-730159.
+1. S. Gunther, N. R. Gauger, and J. B. Schroder, [A Non-Intrusive Parallel-in-Time Adjoint Solver with the XBraid Library](https://arxiv.org/abs/1705.00663), Comput. Vis. Science, Springer, (2018). LLNL-JRNL-730159.
 
 1. A. Hessenthaler, D. Nordsletten, O. Roehrle, J. B. Schroder, R. D. Falgout, [Convergence of the Multigrid-Reduction-in-Time Algorithm for the Linear Elasticity Equations](papers/2017-mgrit-elasticity-v1.pdf), Numer. Linear Algebra Appl., pp. 1-18. 25 (2017). LLNL-JRNL-731168.
 
@@ -50,7 +50,7 @@
 
 1. V. Dobrev, Tz. Kolev, N. A. Petersson, and J. B. Schroder, [Two-level convergence theory for Multigrid Reduction in Time (MGRIT)](papers/mgrit-theory-2016-v2.pdf),  SIAM J. Sci. Comput., 39 (2017), pp. 501-527.  LLNL-JRNL-692418.
 
-1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](papers/pit-mg-space-time-2015-v2.pdf), Computing and Visualization in Science, Springer, (2017). LLNL-JRNL-678572.
+1. R.D. Falgout, S. Friedhoff, Tz.V. Kolev, S.P. MacLachlan, J.B. Schroder and S. Vandewalle, [Multigrid Methods with Space-Time Concurrency](papers/pit-mg-space-time-2015-v2.pdf), Comput. Vis. Science, Springer, (2017). LLNL-JRNL-678572.
 
 1. H. Gahvari, V. A. Dobrev, R. D. Falgout, Tz. V. Kolev, J. B. Schroder, M. Schulz and U. M. Yang, [A Performance Model for Allocating the Parallelism in a Multigrid-in-Time Solver](papers/BraidSC16.pdf), The 7th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS16), Supercomputing 16.  LLNL-CONF-701995.
 
