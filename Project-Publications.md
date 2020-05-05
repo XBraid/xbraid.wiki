@@ -6,6 +6,8 @@
 
 1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). Electronic Transactions on Numerical Analysis. (submitted) (2020).  
 
+1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint, (submitted) (2019).
+
 1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer, (submitted) (2019). 
 
 1. M. Bolten, S. Friedhoff, J. Hahne, S. Schöps, [Parallel-in-Time Simulation of an Electrical Machine using MGRIT](https://arxiv.org/abs/1912.03106), Arxiv preprint, (submitted) (2019). 
@@ -13,8 +15,6 @@
 1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted) (2019). 
 
 1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (accepted), (2020).
-
-1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint (2019).
 
 1. H. De Sterck, S. Friedhoff, A. J. Howse, and S. P. MacLachlan. [Convergence analysis for parallel‐in‐time solution of hyperbolic systems](https://arxiv.org/abs/1903.08928). Numerical Linear Algebra with Applications, e2271, 27 (2020). 
 
