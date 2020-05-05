@@ -6,30 +6,31 @@
 
 1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). Electronic Transactions on Numerical Analysis. (submitted) (2020).  
 
-1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer, (submitted), 2019. 
+1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Computing and Visualization in Science, Springer, (submitted) (2019). 
 
-1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted), (2019). 
+1. M. Bolten, S. Friedhoff, J. Hahne, S. Schöps, [Parallel-in-Time Simulation of an Electrical Machine using MGRIT](https://arxiv.org/abs/1912.03106), Arxiv preprint, (submitted) (2019). 
 
-1. M. Bolten, S. Friedhoff, J. Hahne, S. Schöps, [Parallel-in-Time Simulation of an Electrical Machine using MGRIT](https://arxiv.org/abs/1912.03106), Arxiv preprint, (2019). 
+1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted) (2019). 
 
-1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2019).
+1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (accepted), (2020).
 
-1. S. Friedhoff, J. Hahne, S. Schops, [Multigrid-reduction-in-time for Eddy Current problems](https://arxiv.org/pdf/1905.06879), PAMM, pp. 1-2, 19 (2019).
+1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint (2019).
 
 1. H. De Sterck, S. Friedhoff, A. J. Howse, and S. P. MacLachlan. [Convergence analysis for parallel‐in‐time solution of hyperbolic systems](https://arxiv.org/abs/1903.08928). Numerical Linear Algebra with Applications, e2271, 27 (2020). 
 
 1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, pp. A771-A796. 42 (2020).
 
-1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (accepted), (2020).
+1. S. Friedhoff, J. Hahne, S. Schops, [Multigrid-reduction-in-time for Eddy Current problems](https://arxiv.org/pdf/1905.06879), PAMM, pp. 1-2, 19 (2019).
+
+1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, pp. 1-5. (2019). 
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal Coarse-Grid Operators for Linear Advection](https://arxiv.org/abs/1910.03726), SIAM J. Sci. Comput, (submitted), (2019).  LLNL-JRNL-789101.
 
-1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv, 2019.
 1. J. Christopher, X. Gao, S. Guzik, R. D. Falgout, and J. B. Schroder, Parallel In Time for a Fully Space-Time Adaptive Mesh Refinement Algorithm. AIAA SciTech Forum, pp. 1-10. (Jan, 2020).
 
-1. S. Gunther, L. Ruthotto, J. B. Schroder, E. C. Cyr, and N. R. Gauger, [Layer-Parallel Training of Deep Residual Neural Network](https://arxiv.org/abs/1812.04352), SIAM J. Math Data Science. (accepted), (2019).
+1. S. Gunther, L. Ruthotto, J. B. Schroder, E. C. Cyr, and N. R. Gauger, [Layer-Parallel Training of Deep Residual Neural Network](https://arxiv.org/abs/1812.04352), SIAM J. Math Data Science. pp. 1-23. 2 (2020).
 
-1. B. S. Southworth, [Necessary conditions and tight two-level convergence bounds for parareal and multigrid reduction in time](https://arxiv.org/abs/1810.07292), SIAM J. Matrix Anal., pp. 564-608. 40 (2019)..
+1. B. S. Southworth, [Necessary conditions and tight two-level convergence bounds for parareal and multigrid reduction in time](https://arxiv.org/abs/1810.07292), SIAM J. Matrix Anal., pp. 564-608. 40 (2019).
 
 1. R. D. Falgout, M. Lecouvez, and C. S. Woodward, [A Parallel-in-Time Algorithm for Variable Step Multistep Methods](papers/2017_BDF_Paper_v1.pdf), Journal of Computational Science, 37 (2019), pp. 101-029. LLNL-JRNL-739759
 
