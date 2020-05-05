@@ -10,7 +10,11 @@
 
 1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), Computing and Visualization in Science, Springer, (accepted), (2019). 
 
+1. M. Bolten, S. Friedhoff, J. Hahne, S. Schöps, [Parallel-in-Time Simulation of an Electrical Machine using MGRIT](https://arxiv.org/abs/1912.03106), Arxiv preprint, (2019). 
+
 1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2019).
+
+1. S. Friedhoff, J. Hahne, S. Schops, [Multigrid-reduction-in-time for Eddy Current problems](https://arxiv.org/pdf/1905.06879), PAMM, pp. 1-2, 19 (2019).
 
 1. H. De Sterck, S. Friedhoff, A. J. Howse, and S. P. MacLachlan. [Convergence analysis for parallel‐in‐time solution of hyperbolic systems](https://arxiv.org/abs/1903.08928). Numerical Linear Algebra with Applications, e2271, 27 (2020). 
 
