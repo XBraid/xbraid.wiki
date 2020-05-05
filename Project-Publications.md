@@ -12,12 +12,15 @@
 
 1. S. Guenther, R. D. Falgout, P. Top, C. S. Woodward, J. B. Schroder, Parallel-in-Time Solution of Power Systems with Unscheduled Events, 2019 Power and Energy Society General Meeting (PESGM), IEEE, (submitted), (2019).
 
-1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, (accepted), (2019).
+1. H. De Sterck, S. Friedhoff, A. J. Howse, and S. P. MacLachlan. [Convergence analysis for parallel‐in‐time solution of hyperbolic systems](https://arxiv.org/abs/1903.08928). Numerical Linear Algebra with Applications, e2271, 27 (2020). 
 
-1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (submitted), (2019).
+1. A. Hessenthaler, B. S. Southworth, D. Nordsletten, O. Rohrle, R. D. Falgout, and J. B. Schroder, [Multilevel convergence analysis of multigrid-reduction-in-time](https://arxiv.org/abs/1812.11508), SIAM J. Sci. Comput, pp. A771-A796. 42 (2020).
+
+1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl, (accepted), (2020).
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal Coarse-Grid Operators for Linear Advection](https://arxiv.org/abs/1910.03726), SIAM J. Sci. Comput, (submitted), (2019).  LLNL-JRNL-789101.
 
+1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv, 2019.
 1. J. Christopher, X. Gao, S. Guzik, R. D. Falgout, and J. B. Schroder, Parallel In Time for a Fully Space-Time Adaptive Mesh Refinement Algorithm. AIAA SciTech Forum, pp. 1-10. (Jan, 2020).
 
 1. S. Gunther, L. Ruthotto, J. B. Schroder, E. C. Cyr, and N. R. Gauger, [Layer-Parallel Training of Deep Residual Neural Network](https://arxiv.org/abs/1812.04352), SIAM J. Math Data Science. (accepted), (2019).
