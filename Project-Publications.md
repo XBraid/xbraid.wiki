@@ -26,7 +26,7 @@
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal Coarse-Grid Operators for Linear Advection](https://arxiv.org/abs/1910.03726), SIAM J. Sci. Comput, (submitted), (2019).  LLNL-JRNL-789101.
 
-1. J. Christopher, X. Gao, S. Guzik, R. D. Falgout, and J. B. Schroder, Parallel In Time for a Fully Space-Time Adaptive Mesh Refinement Algorithm. AIAA SciTech Forum, pp. 1-10. (Jan, 2020).
+1. J. Christopher, X. Gao, S. Guzik, R. D. Falgout, and J. B. Schroder, [Parallel In Time for a Fully Space-Time Adaptive Mesh Refinement Algorithm](http://cfdlab.colostate.edu/wp-content/uploads/publications/2020/JoshuaChristopherAIAA2020-0340.pdf). AIAA SciTech Forum, pp. 1-10. (Jan, 2020).
 
 1. S. Gunther, L. Ruthotto, J. B. Schroder, E. C. Cyr, and N. R. Gauger, [Layer-Parallel Training of Deep Residual Neural Network](https://arxiv.org/abs/1812.04352), SIAM J. Math Data Science. pp. 1-23. 2 (2020).
 
