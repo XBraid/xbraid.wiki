@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal coarse-grid operators for linear advection](https://arxiv.org/pdf/1910.03726.pdf), Arxiv preprint, (submitted) (2020). 
+
 1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). ETNA. (submitted) (2020).  
 
 1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint, (submitted) (2019).
