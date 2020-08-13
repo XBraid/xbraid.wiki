@@ -65,6 +65,8 @@
 
 <a name="TechnicalReports"></a> 
 #### Technical Reports
+1. N. Abel, J. Chaudhry, R. D. Falgout, J. B. Schroder, [Multigrid-Reduction-in-Time for the Rotating Shallow Water Equations](/papers/2020_rswe_abel.pdf), 2020, LLNL Technical Report, LLNL-TR-813511.
+
 1. J.B Schroder, [On the Use of Artificial Dissipation for Hyperbolic Problems and Multigrid Reduction in Time  (MGRIT)](papers/2018_art_diss_techrep.pdf), 2018, Technical Report, LLNL-TR-750825.
 
 1. J. B. Schroder, [Parallelizing Over Artificial Neural Network Training Runs with Multigrid](https://arxiv.org/abs/1708.02276), arXiv preprint arXiv:1708.02276, (2017). LLNL-JRNL-736173.
