@@ -1,25 +1,25 @@
 _Some of this document is motivated by the [GitFlow model](http://nvie.com/posts/a-successful-git-branching-model/)_
 ``
-## Adding Non-trivial Features
+## Adding New Features
 
-Non-trivial features will be developed on a separate branch with a name of the form *-dev. Once the feature is finished, tested, and approved, it will be merged back into the master branch and the development branch will be deleted. Here is an example workflow for feature "foo":
+Most features and code changes should be developed on a separate branch. Once the feature is finished, tested, and approved, it will be merged back into the master branch and the development branch will be deleted. Here is an example workflow for feature "foo":
 
 ### Create New Development Branch 
 
-Clone braid into directory braid-foo-dev and change to that directory.
+Clone braid into directory `braid-foo` and change to that directory.
 
-    git clone <braid-repo> braid-foo-dev
-    cd braid-foo-dev
+    git clone <braid-repo> braid-foo
+    cd braid-foo
 
-Create new branch foo-dev (if not already present) and change to that branch.
+Create new branch `foo` (if not already present) and change to that branch.
 
-    git branch foo-dev
-    git checkout foo-dev
+    git branch foo
+    git checkout foo
 
 If co-developing the feature with others, create a shared remote branch and make
 sure that push/pull track the remote branch (the -u option).
 
-    git push -u origin foo-dev
+    git push -u origin foo
 
 ### Then Develop code
 
@@ -34,27 +34,30 @@ sure that push/pull track the remote branch (the -u option).
 
 ### Then Test the code 
 
-It may be useful to merge the master branch into the feature branch at this point, especially if lots of changes were also made on master. Use the --no-ff option any time a merge of two different branches is done, because it produces better branching visualization and history.
+It may be useful to merge the master branch into the feature branch at this point, especially if lots of changes were also made on master. Use the `--no-ff` option any time a merge of two different branches is done, because it produces better branching visualization and history.
 
     git checkout master       # Change to the master branch
     git pull                  # Pull in any new changes made to the master branch
-    git checkout foo-dev      # Change back to the foo-dev branch
-    git merge --no-ff master  # Merge master into the foo-dev branch
+    git checkout foo          # Change back to the foo branch
+    git merge --no-ff master  # Merge master into the foo branch
 
 ### Then Create Pull Request
 
-Create a pull request to finalize changes before merging into the master branch. 
+Create a pull request to finalize changes before merging into the master branch.
 
-Merge the feature into the master branch.
+Before merging, it is wise to first update the feature branch (as outlined above) if it is behind the master, then run additional tests (even if the code itself has no conflicts, behavior changes are possible).
 
-    git checkout master        # Change to the master branch
-    git pull                   # Pull in any new changes made to the master branch
-    git merge --no-ff foo-dev  # Merge foo-dev into the master branch
+Once the pull request is approved, merge the feature into the master branch by selecting *Squash and merge* from the drop-down list on the *Merge pull request* button near the bottom of the page.  This will create a single new commit on the master branch for the merge.  Please take the time to rewrite the default commit message produced by GitHub (for pointers on writing effective commit messages, see below).  The general form of the message should be something like :
 
-Delete the feature branch both locally and remotely.
+> Title for this commit (#pull-request-number-goes-here)
+> 
+> This is an informative stand-alone description of the commit that replaces the itemized commit messages that GitHub inserts by default.
 
-    git branch -d foo-dev
-    git push origin --delete foo-dev
+Select *Confirm squash and merge* when ready to complete the merge.
+
+Delete the feature branch after the merge.  The easiest way to do this is by clicking a button from within the pull request.  Alternatively, the branch can be deleted from the branch listing page.  GitHub will automatically provide a *Restore branch* button in the closed pull request.  It is a good idea to delete your local branch as well, but you will need to use the `-D` option to avoid error messages related to the squash merge (see [this link](https://stackoverflow.com/questions/41946475/git-why-cant-i-delete-my-branch-after-a-squash-merge) for an explanation).
+
+    git branch -D foo
 
 ## Useful Git Commands and Information
 
@@ -67,7 +70,8 @@ See the commit log in a graphical format showing the branch history.
     git log --graph --oneline --decorate --all
 
 Other useful ways to visualize branch history, commit diffs, ...
-* Gitk - Use locally on the command line (i.e., 'gitk' or 'gitk --all'). Consider setting up (and saving) a custom view with 'View -> New view' that shows "All refs" at a minimum.
+
+* Gitk - Use locally on the command line (i.e., `gitk` or `gitk --all`). Consider setting up (and saving) a custom view with `View -> New view` that shows "All refs" at a minimum.
 * Stash - This is for code that is already pushed. It has a really nice branch diffing tool.
 
 ### Writing Effective Git Commit Logs
