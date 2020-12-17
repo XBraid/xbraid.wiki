@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. B. S. Southworth, W. Mitchell, A. Hessenthaler, F. Danieli, [Tight two-level convergence of Linear Parareal and MGRIT: Extensions and implications in practice](https://arxiv.org/abs/2010.11879), Arxiv preprint, (submitted) (2020).
+
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal coarse-grid operators for linear advection](https://arxiv.org/pdf/1910.03726.pdf), Arxiv preprint, (submitted) (2020). LLNL-JRNL-789101.
 
 1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). ETNA. (accepted) (2020).  
