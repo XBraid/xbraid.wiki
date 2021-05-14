@@ -4,11 +4,15 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. F. Danieli and S. MacLachlan, [Multigrid Reduction in Time for non-linear hyperbolic equations](https://arxiv.org/abs/2104.09404), Arxiv preprint, (submitted) (2021). 
+
 1. A. Hessenthaler, R. D. Falgout, J. B. Schroder, Adelaide de Vecchi, D. Nordsletten, and O. Rohrle, [Time-periodic steady-state solution of fluid-structure interaction and cardiac flow problems through multigrid-reduction-in-time](https://arxiv.org/abs/2105.00305), Arxiv preprint, (submitted) (2021).
 
 1. B. S. Southworth, W. Mitchell, A. Hessenthaler, F. Danieli, [Tight two-level convergence of Linear Parareal and MGRIT: Extensions and implications in practice](https://arxiv.org/abs/2010.11879), Arxiv preprint, (submitted) (2020).
 
 1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint, (submitted) (2019). 
+
+1. J. Hahne, S. Friedhoff, M. Bolten, [PyMGRIT: A Python Package for the Parallel-in-Time Method MGRIT](https://doi.org/10.1145/3446979), ACM TOMS, 47 (2021).
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal coarse-grid operators for linear advection](https://arxiv.org/pdf/1910.03726.pdf), Numer. Linear Algebra Appl., e2367 (2021).
 
