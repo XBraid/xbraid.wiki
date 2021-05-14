@@ -4,13 +4,15 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. A. Hessenthaler, R. D. Falgout, J. B. Schroder, Adelaide de Vecchi, D. Nordsletten, and O. Rohrle, [Time-periodic steady-state solution of fluid-structure interaction and cardiac flow problems through multigrid-reduction-in-time](https://arxiv.org/abs/2105.00305), Arxiv preprint, (submitted) (2021). }
+
 1. B. S. Southworth, W. Mitchell, A. Hessenthaler, F. Danieli, [Tight two-level convergence of Linear Parareal and MGRIT: Extensions and implications in practice](https://arxiv.org/abs/2010.11879), Arxiv preprint, (submitted) (2020).
 
 1. H. De Sterck, R. D. Falgout, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Optimizing MGRIT and Parareal coarse-grid operators for linear advection](https://arxiv.org/pdf/1910.03726.pdf), Arxiv preprint, (submitted) (2020). LLNL-JRNL-789101.
 
 1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint, (submitted) (2019). 
 
-1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl., (accepted), (2020).
+1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl., e2301. 28 (2020).
 
 1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). ETNA, pp. 210-233. 54 (2021).  
 
