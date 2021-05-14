@@ -18,6 +18,8 @@
 
 1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), International Journal of Computing and Visualization in Science and Engineering, pp. 1-9. 1 (2021). 
 
+1. J. Christopher, R. D. Falgout, J. B. Schroder, X. Gao, S. Guzik. [A space-time parallel algorithm with adaptive mesh refinement for computational fluid dynamics](https://link.springer.com/article/10.1007/s00791-020-00334-1). Comput. Visual Sci. 23, 13 (2020). 
+
 1. M. Bolten, S. Friedhoff, J. Hahne, S. Schöps, [Parallel-in-Time Simulation of an Electrical Machine using MGRIT](https://arxiv.org/abs/1912.03106), Computing and Visualization in Science, pp. 1-14. 23 (2020).
 
 1. J. Christopher, X. Gao, S. M. Guzik, R. D. Falgout, and J. B. Schroder, [Fully Parallelized Space-Time Adaptive Meshes for the Compressible Navier-Stokes Equations Using Multigrid Reduction in Time](https://math.unm.edu/~schroder/docs/ChGaGuFaSc2019.pdf), Comput. Vis. Science, Springer, pp. 1-19. 23 (2020). 
