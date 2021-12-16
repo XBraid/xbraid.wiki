@@ -4,6 +4,14 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. S. M. Guzik, J. Christopher, X. Gao, J. B. Schroder, and R. D.
+Falgout, On the use of a multigrid-reduction-in-time algorithm for
+multiscale convergence of turbulent simulations, Computers and Fluids.
+Submitted. 2021.
+
+1. M Sugiyama, J. B. Schroder, B. S. Southworth, and S. Friedhoff,
+[Weighted Relaxation for Multigrid Reduction in Time](https://arxiv.org/abs/2107.02290), Arxiv preprint, (submitted) (2021).
+
 1. F. Danieli and S. MacLachlan, [Multigrid Reduction in Time for non-linear hyperbolic equations](https://arxiv.org/abs/2104.09404), Arxiv preprint, (submitted) (2021). 
 
 1. A. Hessenthaler, R. D. Falgout, J. B. Schroder, Adelaide de Vecchi, D. Nordsletten, and O. Rohrle, [Time-periodic steady-state solution of fluid-structure interaction and cardiac flow problems through multigrid-reduction-in-time](https://arxiv.org/abs/2105.00305), Arxiv preprint, (submitted) (2021).
