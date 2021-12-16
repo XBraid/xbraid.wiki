@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. J. Hahne, B. Southworth, and S. Friedhoff, [Asynchronous Truncated Multigrid-reduction-in-time, AT-MGRIT](https://arxiv.org/pdf/2107.09596.pdf), Arxiv preprint, (submitted) (2021).
+
 1. S. M. Guzik, J. Christopher, X. Gao, J. B. Schroder, and R. D.
 Falgout, On the use of a multigrid-reduction-in-time algorithm for
 multiscale convergence of turbulent simulations, Computers and Fluids.
