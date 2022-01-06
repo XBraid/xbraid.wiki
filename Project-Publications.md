@@ -28,7 +28,7 @@ Submitted. 2021.
 
 1. S. Friedhoff, and B. S. Southworth, [On "Optimal" h-Independent Convergence of Parareal and MGRIT using Runge-Kutta Time Integration](https://arxiv.org/abs/1906.06672),  Numer. Linear Algebra Appl., e2301. 28 (2021).
 
-1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://math.unm.edu/~schroder/docs/FaMaOnSc2020.pdf). ETNA, pp. 210-233. 54 (2021).  
+1. R.D. Falgout, T. A. Manteuffel, B. O'Neill, and J.B. Schroder, [Multigrid Reduction in Time with Richardson Extrapolation](https://etna.math.kent.edu/vol.54.2021/pp210-233.dir/pp210-233.pdf). ETNA, pp. 210-233. 54 (2021).  
 
 1. E. C. Cyr, S. Guenther, and J. B. Schroder, [Multilevel Initialization for Layer-Parallel Deep Neural Network Training](https://arxiv.org/abs/1912.08974), International Journal of Computing and Visualization in Science and Engineering, pp. 1-9. 1 (2021). 
 
