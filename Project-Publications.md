@@ -6,6 +6,8 @@
 
 1. H. De Sterck, R. D. Falgout, and O. A. Krzysik, [Fast Multigrid Reduction-in-Time for Advection via Modified Semi-Lagrangian Coarse-Grid Operators](https://arxiv.org/abs/2203.13382), Arxiv preprint, (submitted) (2022).
 
+1. G. E. Moon, E. C. Cyr, [Parallel Training of GRU Networks with a Multi-Grid Solver for Long Sequences](https://arxiv.org/abs/2203.04738), ICLR (2022).
+
 1. D. A. Vargas, R. D. Falgout, S. Guenther, and J. B. Schroder, [Toward Parallel in Time for Chaotic Dynamical Systems](https://arxiv.org/abs/2201.10441), Arxiv preprint, Copper Mountain Conference Student Paper Winner, (2022)
 
 1. J. Hahne, B. Southworth, and S. Friedhoff, [Asynchronous Truncated Multigrid-reduction-in-time, AT-MGRIT](https://arxiv.org/pdf/2107.09596.pdf), Arxiv preprint, (submitted) (2021).
