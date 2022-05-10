@@ -18,9 +18,9 @@ Submitted. 2021.
 
 1. F. Danieli and S. MacLachlan, [Multigrid Reduction in Time for non-linear hyperbolic equations](https://arxiv.org/abs/2104.09404), Arxiv preprint, (submitted) (2021). 
 
-1. A. Hessenthaler, R. D. Falgout, J. B. Schroder, Adelaide de Vecchi, D. Nordsletten, and O. Rohrle, [Time-periodic steady-state solution of fluid-structure interaction and cardiac flow problems through multigrid-reduction-in-time](https://arxiv.org/abs/2105.00305), Arxiv preprint, Computer Methods in Applied Mechanics and Engineering, pp. 1-27. 389 (2022).
+1. A. Hessenthaler, R. D. Falgout, J. B. Schroder, Adelaide de Vecchi, D. Nordsletten, and O. Rohrle, [Time-periodic steady-state solution of fluid-structure interaction and cardiac flow problems through multigrid-reduction-in-time](https://arxiv.org/abs/2105.00305), Computer Methods in Applied Mechanics and Engineering, pp. 1-27. 389 (2022).
 
-1. B. S. Southworth, W. Mitchell, A. Hessenthaler, F. Danieli, [Tight two-level convergence of Linear Parareal and MGRIT: Extensions and implications in practice](https://arxiv.org/abs/2010.11879), Arxiv preprint, Springer Proceedings in Mathematics and Statistics, 356 (2021). 
+1. B. S. Southworth, W. Mitchell, A. Hessenthaler, F. Danieli, [Tight two-level convergence of Linear Parareal and MGRIT: Extensions and implications in practice](https://arxiv.org/abs/2010.11879), Springer Proceedings in Mathematics and Statistics, 356 (2021). 
 
 1. O. A. Krzysik, H. De Sterck, S. P. MacLachlan, and S. Friedhoff, [On selecting coarse-grid operators for Parareal and MGRIT applied to linear advection](https://arxiv.org/abs/1902.07757), Arxiv preprint, (submitted) (2019). 
 
