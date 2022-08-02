@@ -104,3 +104,5 @@ Submitted. 2021.
 1. J. Schroder and R. Falgout, [XBraid Tutorial](papers/2017-3-28-tutorial-Copper.pdf),  18th Copper Mountain Conference on Multigrid Methods, March, 2017, Copper Mountain, Colorado.
 
 1. J. Schroder and R. Falgout, [XBraid Tutorial](papers/2017-10-28-tutorial-Ascona-v2.pdf),  6th Conference on Parallel-in-Time Integration, October, 2017, Ascona, Switzerland.
+
+1. J. Schroder and R. Falgout, [XBraid Tutorial](papers/2022_tutorial.pdf),  CBMS Parallel-in-Time Summer School, August, 2022, Houghton, Michigan.
