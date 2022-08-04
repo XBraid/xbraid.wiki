@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. H. De Sterck, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan [Multigrid reduction-in-time convergence for advection problems: A Fourier analysis perspective](https://arxiv.org/abs/2208.01526), Arxiv preprint, (submitted) (2022).
+
 1. H. De Sterck, R. D. Falgout, and O. A. Krzysik, [Fast Multigrid Reduction-in-Time for Advection via Modified Semi-Lagrangian Coarse-Grid Operators](https://arxiv.org/abs/2203.13382), Arxiv preprint, (submitted) (2022).
 
 1. G. E. Moon, E. C. Cyr, [Parallel Training of GRU Networks with a Multi-Grid Solver for Long Sequences](https://arxiv.org/abs/2203.04738), ICLR (2022).
