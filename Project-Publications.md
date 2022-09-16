@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Efficient multigrid reduction-in-time for method-of-lines discretizations of linear advection](https://arxiv.org/abs/2209.06916), Arxiv preprint, (submitted) (2022).
+
 1. D. A. Vargas, R. D. Falgout, S. Günther, and J. B. Schroder, [Multigrid Reduction in Time for Chaotic Dynamical Systems](https://arxiv.org/abs/2208.12629), Arxiv preprint, (submitted) (2022).
 
 1. H. De Sterck, S. Friedhoff, O. A. Krzysik, and S. P. MacLachlan, [Multigrid reduction-in-time convergence for advection problems: A Fourier analysis perspective](https://arxiv.org/abs/2208.01526), Arxiv preprint, (submitted) (2022).
