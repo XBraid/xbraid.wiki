@@ -16,7 +16,7 @@
 
 1. D. A. Vargas, R. D. Falgout, S. Guenther, and J. B. Schroder, [Toward Parallel in Time for Chaotic Dynamical Systems](https://arxiv.org/abs/2201.10441), Arxiv preprint, Copper Mountain Conference Student Paper Winner, (2022)
 
-1. J. Hahne, B. Southworth, and S. Friedhoff, [Asynchronous Truncated Multigrid-reduction-in-time, AT-MGRIT](https://arxiv.org/pdf/2107.09596.pdf), Arxiv preprint, (submitted) (2021).
+1. J. Hahne, B. Southworth, and S. Friedhoff, [Asynchronous Truncated Multigrid-reduction-in-time, AT-MGRIT](https://arxiv.org/pdf/2107.09596.pdf), SIAM Journal on Scientific Computing, S281-S306, 2022. 
 
 1. S. M. Guzik, J. Christopher, X. Gao, J. B. Schroder, and R. D.
 Falgout, On the use of a multigrid-reduction-in-time algorithm for
@@ -24,7 +24,8 @@ multiscale convergence of turbulent simulations, Computers and Fluids.
 Submitted. 2021.
 
 1. M Sugiyama, J. B. Schroder, B. S. Southworth, and S. Friedhoff,
-[Weighted Relaxation for Multigrid Reduction in Time](https://arxiv.org/abs/2107.02290), Arxiv preprint, (submitted) (2021).
+[Weighted Relaxation for Multigrid Reduction in Time](https://arxiv.org/abs/2107.02290), 
+Numerical Linear Algebra with Applications, pp. 1-20. 30 (2023).
 
 1. F. Danieli and S. MacLachlan, [Multigrid Reduction in Time for non-linear hyperbolic equations](https://arxiv.org/abs/2104.09404), Arxiv preprint, (submitted) (2021). 
 
