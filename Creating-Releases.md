@@ -25,8 +25,11 @@ This approach is based loosely on Semantic Versioning, but ultimately the decisi
 1. Review documentation, especially 
 braid/docs/user_manual.pdf
  
+1. Commit and push any final changes for release
+
 1. Create release tag with the command
-git tag -a vMAJOR.MINOR.PATCH   -m   "XBraid version MAJOR.MINOR.PATCH"
+
+    git tag -a vMAJOR.MINOR.PATCH   -m   "XBraid version MAJOR.MINOR.PATCH"
 
 1. Commit your new tag with the commit message
 git push origin --tags 
