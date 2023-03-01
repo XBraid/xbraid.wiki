@@ -32,7 +32,8 @@ braid/docs/user_manual.pdf
     git tag -a vMAJOR.MINOR.PATCH   -m   "XBraid version MAJOR.MINOR.PATCH"
 
 1. Commit your new tag with the commit message
-git push origin --tags 
+
+    git push origin --tags 
  
 1. Go to the Releases-->Tags Page, and edit the release notes.
     * Drag and drop the user_manual.pdf and developer_manual.pdf as release assets
