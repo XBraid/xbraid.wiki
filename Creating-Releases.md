@@ -36,7 +36,7 @@ braid/docs/user_manual.pdf
     git push origin --tags 
  
 1. Go to the Releases-->Tags Page, and edit the release notes.
-    * Drag and drop the user_manual.pdf and developer_manual.pdf as release assets
+    * Drag and drop the user_manual.pdf and developer_manual.pdf into the release notes to upload them, or they can be added as separate assets.
     * Add this string "See CHANGELOG for details of new features."
 
 1. Double check the links for the manuals and tar-balls 
