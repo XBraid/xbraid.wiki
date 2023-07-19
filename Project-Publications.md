@@ -96,6 +96,8 @@ Numerical Linear Algebra with Applications, pp. 1-20. 30 (2023).
 
 <a name="TechnicalReports"></a> 
 #### Technical Reports
+1. R. D. Falgout, J. B. Schroder, [Parallel Time Integration – An Approaching Paradigm Shift for Scientific Computing](papers/pint-proof-2023.pdf), 2023, LLNL Technical Report, LLNL-TR-851068.
+
 1. N. Abel, J. Chaudhry, R. D. Falgout, J. B. Schroder, [Multigrid-Reduction-in-Time for the Rotating Shallow Water Equations](papers/2020_rswe_abel.pdf), 2020, LLNL Technical Report, LLNL-TR-813511.
 
 1. J.B Schroder, [On the Use of Artificial Dissipation for Hyperbolic Problems and Multigrid Reduction in Time  (MGRIT)](papers/2018_art_diss_techrep.pdf), 2018, Technical Report, LLNL-TR-750825.
@@ -107,7 +109,7 @@ Numerical Linear Algebra with Applications, pp. 1-20. 30 (2023).
 1. R. D. Falgout, A. Katz, Tz. V. Kolev, J. B. Schroder, A. Wissink, U. M. Yang, [Parallel Time Integration with Multigrid Reduction for a Compressible Fluid Dynamics Application](papers/strand2d-pit-2014.pdf), Technical Report, 2014, LLNL-JRNL-663416.
 
 <a name="Tutorials"></a> 
-#### Tutotrials
+#### Tutorials
 1. J. Schroder and R. Falgout, [XBraid Tutorial](papers/2017-3-28-tutorial-Copper.pdf),  18th Copper Mountain Conference on Multigrid Methods, March, 2017, Copper Mountain, Colorado.
 
 1. J. Schroder and R. Falgout, [XBraid Tutorial](papers/2017-10-28-tutorial-Ascona-v2.pdf),  6th Conference on Parallel-in-Time Integration, October, 2017, Ascona, Switzerland.
