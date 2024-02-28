@@ -4,7 +4,7 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
-1. E. C. Cyr, J. Hahne, N. S. Moore, J. B. Schroder, B. S. Southworth, D. A. Vargas, TorchBraid: High-Performance Layer-Parallel Training of Deep Neural Networks with MPI and GPU Acceleration. Submitted, December 2023.
+1. E. C. Cyr, J. Hahne, N. S. Moore, J. B. Schroder, B. S. Southworth, D. A. Vargas, TorchBraid: High-Performance Layer-Parallel Training of Deep Neural Networks with MPI and GPU Acceleration. Submitted, 2023.
 
 1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of scalar nonlinear conservation laws](https://arxiv.org/abs/2401.04936), Arxiv preprint, (submitted) (2024).
 
