@@ -6,7 +6,7 @@
 
 1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of hyperbolic PDE systems via characteristic-variable block preconditioning](https://arxiv.org/abs/2407.03873), SIAM Journal on Scientific Computing, (to appear) (2025).
 
-1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of scalar nonlinear conservation laws](https://arxiv.org/abs/2401.04936), Arxiv preprint, (submitted) (2024).
+1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of scalar nonlinear conservation laws](https://arxiv.org/abs/2401.04936), SIAM Journal on Scientific Computing, (to appear) (2025).
 
 1. E. C. Cyr, J. Hahne, N. S. Moore, J. B. Schroder, B. S. Southworth, D. A. Vargas, TorchBraid: High-Performance Layer-Parallel Training of Deep Neural Networks with MPI and GPU Acceleration. (submitted) 2023.
 
