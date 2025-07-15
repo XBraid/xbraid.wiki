@@ -8,7 +8,7 @@
 
 1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of scalar nonlinear conservation laws](https://arxiv.org/abs/2401.04936), SIAM Journal on Scientific Computing, (to appear) (2025).
 
-1. E. C. Cyr, J. Hahne, N. S. Moore, J. B. Schroder, B. S. Southworth, D. A. Vargas, TorchBraid: High-Performance Layer-Parallel Training of Deep Neural Networks with MPI and GPU Acceleration. (submitted) 2023.
+1. E. C. Cyr, J. Hahne, N. S. Moore, J. B. Schroder, B. S. Southworth, D. A. Vargas, TorchBraid: High-Performance Layer-Parallel Training of Deep Neural Networks with MPI and GPU Acceleration. ACM TOMS, (to appear) (2025).
 
 1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Efficient multigrid reduction-in-time for method-of-lines discretizations of linear advection](https://arxiv.org/abs/2209.06916), Journal of Scientific Computing, pp. 1-31. 96 (2023).
 
