@@ -4,6 +4,8 @@
 <a name="Peer-Reviewed"></a> 
 #### Peer-Reviewed Publications
 
+1. D. A. Vargas, P. Blonigan, E. C. Cyr, R. D. Falgout, S. Guenther, and J. B. Schroder, [Parallel-in-time relaxation for chaotic systems with timescale-independent convergence](https://arxiv.org/abs/2612.06547), (submitted).
+
 1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of hyperbolic PDE systems via characteristic-variable block preconditioning](https://arxiv.org/abs/2407.03873), SIAM Journal on Scientific Computing, (to appear) (2025).
 
 1. H. De Sterck, R. D. Falgout, O. A. Krzysik, and J. B. Schroder, [Parallel-in-time solution of scalar nonlinear conservation laws](https://arxiv.org/abs/2401.04936), SIAM Journal on Scientific Computing, (to appear) (2025).
